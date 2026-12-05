@@ -1,0 +1,31 @@
+RESPUESTAS - Prueba Técnica Junior Desarrollo UIFCE
+
+1. ¿Cómo organizó los datos y las funciones principales de la aplicación?
+
+Para el diagrama ER organicé las entidades en tres capas: catálogos base (ROL, CATEGORIA, PRIORIDAD, ESTADO), entidad principal (SOLICITUD con sus relaciones), y entidades de soporte (HISTORIAL_ESTADO, COMENTARIO, ADJUNTO, NOTIFICACION, SLA, CONFIGURACION). Las relaciones siguen el flujo del negocio: usuarios crean y atienden solicitudes, solicitudes cambian de estado generando historial, y todo tiene trazabilidad mediante timestamps y FKs de auditoría.
+
+En el aplicativo web apliqué primero Spec Driven Development: documenté requerimientos, diseño y tareas en .kiro/specs antes de codificar. Separé el código en módulos por responsabilidad (data, storage, query, business, render, chatbot, app). La fuente de verdad es un arreglo de solicitudes en memoria, persistido en localStorage; app.js orquesta el flujo y cada módulo expone solo su dominio.
+
+2. ¿Cómo garantizó que los filtros, los indicadores y el cambio de estado se mantuvieran sincronizados?
+
+En el modelo de datos diseñé el campo id_estado en SOLICITUD como FK hacia ESTADO, permitiendo consultas JOIN para filtrar. HISTORIAL_ESTADO registra cada transición con timestamps. Los indicadores se calculan con COUNT agrupado por estado, y las cardinalidades 1:N garantizan integridad referencial al cambiar estados.
+
+En la web, cualquier mutación (registro, filtro, cambio de estado o restablecer) pasa por una sola función de refresco que recalcula indicadores, aplica filtros sobre la misma lista y vuelve a pintar el DOM. Así no hay vistas desfasadas: una sola fuente de datos y un único punto de sincronización. Al final validé esto con Test Driven Development (suite de propiedades con fast-check sobre filtros, indicadores y transiciones).
+
+3. ¿Cuál fue la parte más difícil de la prueba y cómo la resolvió?
+
+Decidir el nivel de detalle del diagrama ER fue complejo: los requisitos pedían lo mínimo pero un sistema real necesita más. Resolví un modelo de 13 tablas justificando cada una (ROL, SLA, ADJUNTO, auditoría) pensando en producción, aunque exceda lo mínimo.
+
+En la web, lo más difícil fue mantener reglas de negocio correctas (validación, máquina de estados Pendiente→En proceso→Finalizada, filtros combinados y orden por prioridad) sin frameworks. Lo resolví con el spec primero y luego TDD: escribí propiedades (Properties 1–17) que fallaban o guiaban el diseño, implementé hasta pasar la suite y así cerré regresiones al agregar extras.
+
+4. ¿Qué parte no alcanzó a completar y cómo la terminaría?
+
+En el diagrama ER completé las entidades y relaciones requeridas. Con más tiempo agregaría ETIQUETAS, PLANTILLAS_RESPUESTA y METRICAS_USUARIO, además de triggers/procedures para SLA y contadores.
+
+En el aplicativo web completé lo exigido (Anexo A, formulario, indicadores, consulta, cambio de estado, persistencia y restablecer) más extras de accesibilidad/usabilidad no pedidos: fecha y hora de creación en cada tarjeta (zona Colombia) y el chatbot Uifcito para armar una solicitud por conversación guiada. Con más tiempo mejoraría contraste/teclado en el chat y exportar reportes.
+
+5. ¿Utilizó documentación, buscadores o herramientas de inteligencia artificial? Indique cuáles y para qué.
+
+Utilicé Claude Code para estructura inicial del diagrama, validación de sintaxis Mermaid y sugerencias de campos de auditoría. Google para sintaxis de diagramas ER. Las decisiones arquitectónicas del modelo (13 tablas, soft-deletes, SLA, adjuntos, notificaciones) fueron conscientes pensando en producción.
+
+Para la web usé Cursor (asistente de código) para acelerar módulos, tests y el chatbot; la documentación oficial de MDN (localStorage, DOM) y Node.js test runner; fast-check para property-based testing. El flujo fue: SDD en .kiro → implementación → TDD para verificar requerimientos. Las decisiones de alcance (fecha/hora en tarjetas, Uifcito) las tomé yo; la IA ayudó a redactar y probar, no a inventar reglas de negocio sin revisión.

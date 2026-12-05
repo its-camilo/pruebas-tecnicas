@@ -1,0 +1,32 @@
+@font-face {
+    font-family: "Abel";
+    src: url("../fonts/Abel/Abel-Regular.ttf");
+    src: url("../fonts/Abel/Abel-Regular.ttf") format('truetype')
+
+    }
+@font-face {
+    font-family: "Wix Madefor Display'),";
+    src: url("../fonts/Wix_Madefor_Display/WixMadeforDisplay-VariableFont_wght.ttf");
+    src: url("../fonts/Wix_Madefor_Display/WixMadeforDisplay-VariableFont_wght.ttf") format('truetype')
+    
+    }
+/* Ancizar Sans local font faces (used by Pago Virtual title) */
+@font-face {
+    font-family: 'Ancizar Sans';
+    src: url('../fonts/ancizar_sans-regular-webfont.woff2') format('woff2'),
+         url('../fonts/ancizar_sans-regular-webfont.woff') format('woff'),
+         url('../fonts/ancizar_sans-regular-webfont.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Ancizar Sans';
+    src: url('../fonts/ancizar_sans-bold-webfont.woff2') format('woff2'),
+         url('../fonts/ancizar_sans-bold-webfont.woff') format('woff'),
+         url('../fonts/ancizar_sans-bold-webfont.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}

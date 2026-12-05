@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Gestor de solicitudes de soporte tecnológico — UIFCE, Facultad de Ciencias Económicas, Universidad Nacional de Colombia."
+    />
+    <title>UIFCE · Gestor de solicitudes</title>
+    <link rel="icon" href="./assets/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="./assets/favicon.png" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+
+    <div
+      id="toast-stack"
+      class="toast-stack"
+      aria-live="polite"
+      aria-relevant="additions"
+    ></div>
+
+    <div class="ambiente" aria-hidden="true">
+      <div class="ambiente-grid"></div>
+      <div class="ambiente-glow"></div>
+    </div>
+
+    <div id="app" class="shell">
+      <header class="masthead">
+        <div class="masthead-brand">
+          <p class="masthead-org">Universidad Nacional de Colombia</p>
+          <h1 class="masthead-title">
+            <span class="brand-mark">UIFCE</span>
+            <span class="brand-sub">Gestor de solicitudes</span>
+          </h1>
+          <p class="masthead-lead">
+            Mesa de soporte de la Unidad de Informática · Facultad de Ciencias Económicas
+          </p>
+        </div>
+        <div id="indicadores" class="indicadores" aria-live="polite"></div>
+      </header>
+
+      <main id="contenido-principal" class="workspace">
+        <aside class="rail" aria-label="Registro y administración">
+          <section class="panel panel-registro" aria-labelledby="titulo-registro">
+            <header class="panel-head">
+              <h2 id="titulo-registro">Registrar solicitud</h2>
+              <p class="panel-lead">Captura una petición de soporte para la cola UIFCE.</p>
+            </header>
+
+            <div
+              id="errores-formulario"
+              class="alerta alerta-error"
+              role="alert"
+              hidden
+            ></div>
+
+            <form id="formulario-registro" class="form-registro" novalidate>
+              <div class="campo">
+                <label for="solicitante">Solicitante</label>
+                <input
+                  id="solicitante"
+                  name="solicitante"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  maxlength="120"
+                />
+              </div>
+
+              <div class="campo">
+                <label for="correo">Correo</label>
+                <input
+                  id="correo"
+                  name="correo"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  maxlength="120"
+                />
+              </div>
+
+              <div class="campo-fila">
+                <div class="campo">
+                  <label for="categoria">Categoría</label>
+                  <select id="categoria" name="categoria" required>
+                    <option value="">Selecciona</option>
+                    <option value="Software">Software</option>
+                    <option value="Hardware">Hardware</option>
+                    <option value="Acceso">Acceso</option>
+                    <option value="Otro">Otro</option>
+                  </select>
+                </div>
+
+                <div class="campo">
+                  <label for="prioridad">Prioridad</label>
+                  <select id="prioridad" name="prioridad" required>
+                    <option value="">Selecciona</option>
+                    <option value="Alta">Alta</option>
+                    <option value="Media">Media</option>
+                    <option value="Baja">Baja</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="campo">
+                <label for="descripcion">Descripción</label>
+                <textarea
+                  id="descripcion"
+                  name="descripcion"
+                  rows="4"
+                  required
+                  minlength="10"
+                  maxlength="200"
+                  placeholder="Describe el problema en 10 a 200 caracteres"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primario">Guardar solicitud</button>
+            </form>
+          </section>
+
+          <section class="panel panel-admin" aria-labelledby="titulo-admin">
+            <h2 id="titulo-admin" class="visually-hidden">Administración</h2>
+            <button type="button" id="btn-restablecer-datos" class="btn btn-peligro">
+              Restablecer datos iniciales
+            </button>
+            <p class="hint-admin">
+              Reemplaza el listado actual por las seis solicitudes de ejemplo del Anexo A.
+            </p>
+          </section>
+        </aside>
+
+        <section class="cola" aria-labelledby="titulo-cola">
+          <header class="panel-head panel-head-inline">
+            <div>
+              <h2 id="titulo-cola">Cola de atención</h2>
+              <p class="panel-lead">Orden: Alta → Media → Baja; dentro de cada prioridad, por fecha de creación.</p>
+            </div>
+          </header>
+
+          <form id="panel-consulta" class="panel-consulta" aria-label="Consulta de solicitudes">
+            <div class="campo">
+              <label for="filtro-estado">Estado</label>
+              <select id="filtro-estado" name="estado">
+                <option value="Todos">Todos</option>
+                <option value="Pendiente">Pendiente</option>
+                <option value="En proceso">En proceso</option>
+                <option value="Finalizada">Finalizada</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="filtro-categoria">Categoría</label>
+              <select id="filtro-categoria" name="categoria">
+                <option value="Todas">Todas</option>
+                <option value="Software">Software</option>
+                <option value="Hardware">Hardware</option>
+                <option value="Acceso">Acceso</option>
+                <option value="Otro">Otro</option>
+              </select>
+            </div>
+
+            <div class="campo campo-buscar">
+              <label for="filtro-texto">Buscar</label>
+              <input
+                id="filtro-texto"
+                name="texto"
+                type="search"
+                placeholder="Solicitante, correo o descripción"
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="campo campo-accion">
+              <label class="label-fantasma" for="btn-restablecer-criterios">Criterios</label>
+              <button type="button" id="btn-restablecer-criterios" class="btn btn-secundario">
+                Limpiar filtros
+              </button>
+            </div>
+          </form>
+
+          <div id="listado-solicitudes" class="listado" aria-live="polite"></div>
+        </section>
+      </main>
+
+      <footer class="pie">
+        <p>UIFCE · Facultad de Ciencias Económicas · Universidad Nacional de Colombia</p>
+      </footer>
+    </div>
+
+    <!-- Scripts clásicos (sin type=module) para abrir index.html vía file:// -->
+    <script src="./js/data.js"></script>
+    <script src="./js/query.js"></script>
+    <script src="./js/business.js"></script>
+    <script src="./js/storage.js"></script>
+    <script src="./js/render.js"></script>
+    <script src="./js/chatbot.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>

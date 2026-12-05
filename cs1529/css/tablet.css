@@ -1,0 +1,31 @@
+@media (min-width: 481px) and (max-width: 991px) {
+  .service-item {
+    padding: 1.5rem !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    gap: 1.5rem !important;
+  }
+
+  .service-text {
+    flex: 1 !important;
+    font-size: 1.3rem !important;
+  }
+
+  .service-btn.icon-static {
+    flex-shrink: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 70px !important;
+    width: 70px !important;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  
+}
+

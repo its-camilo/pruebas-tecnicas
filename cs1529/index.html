@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]> <html class="ie6 oldie"> <![endif]-->
+<!--[if IE 7]> <html class="ie7 oldie"> <![endif]-->
+<!--[if IE 8]> <html class="ie8 oldie"> <![endif]-->
+<!--[if IE 9]> <html class="ie9 oldie"> <![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="es">
+<!--<![endif]-->
+
+<head>
+  <meta charset="utf-8" />
+  <!--
+  =============================================================================
+  === PLANTILLA DESARROLLADA POR LA OFICINA DE MEDIOS DIGITALES - UNIMEDIOS ===
+  =============================================================================
+  -->
+
+  <!-- base href="http://pagovirtual.unal.edu.co/" -->
+  <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
+  <meta name="revisit-after" content="1 hour" />
+  <meta name="distribution" content="all" />
+  <meta name="viewport"content="width=device-width, initial-scale=1.0, minimum-scale=0.5, maximum-scale=2.5, user-scalable=yes" />
+  <meta name="expires" content="1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="robots" content="all" />
+  <meta name="author" content="OMD - Unimedios / HTML">
+  <link rel="stylesheet" type="text/css" href="css/frontend.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="css/accesibilidad.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="css/bootstrap-theme.min.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="css/reset.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="css/unal.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="css/base.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="css/tablet.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="css/phone.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="css/small.css" media="all" />
+  <link rel="stylesheet" type="text/css" href="css/printer.css" media="print" />
+  <link rel="stylesheet" type="text/css" href="css/icons.css" />
+
+  <script src="js/jquery.js" type="text/javascript"></script>
+  <script src="js/unal.js" type="text/javascript"></script>
+  <script src="js/accesibilidad.js" type="text/javascript"></script>
+  <script src="js/bootstrap.bundle.min.js" type="text/javascript"></script>
+  <!--[if lt IE 9
+      ]><script src="js/html5shiv.js" type="text/javascript"></script
+    ><![endif]-->
+  <!--[if lt IE 9
+      ]><script src="js/respond.js" type="text/javascript"></script
+    ><![endif]-->
+
+
+  <title>Pago virtual
+  </title>
+</head>
+ 
+<body>
+  <!-- Servicios -->
+  <div id="services">
+    <ul class="dropdown-menu" id="servicios">
+      <li>
+        <a href="https://smartkey.xertica.com/cloudkey/a/unal.edu.co/user/login" target="_blank"><img src="images/icnServEmail.png" width="32" height="32"
+            alt="Correo Electrónico" />Correo Electrónico</a>
+      </li>
+      <li>
+        <a href="https://dninfoa.unal.edu.co" target="_blank"><img src="images/icnServSia.png" width="32" height="32"
+            alt="Dirección Nacional de Información Académica" />DINARA - SIA</a>
+      </li>
+      <li>
+        <a href="http://bibliotecas.unal.edu.co" target="_blank"><img src="images/icnServLibrary.png" width="32"
+            height="32" alt="Biblioteca" />Bibliotecas</a>
+      </li>
+      <li>
+        <a href="http://personal.unal.edu.co" target="_blank"><img src="images/icnServCall.png" width="32" height="32"
+            alt="Convocatorias" />Convocatorias</a>
+      </li>
+      <li>
+        <a href="http://identidad.unal.edu.co"><img src="images/icnServIdentidad.png" width="32" height="32"
+            alt="Identidad UNAL" />Identidad UNAL</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Header -->
+  <header id="unalTop">
+    <!-- Logo -->
+    <div class="logo">
+      <a href="https://unal.edu.co">
+        <!--[if (gte IE 9)|!(IE)]><!-->
+        <svg width="93%" height="93%">
+          <image xlink:href="images/escudoUnal.svg" width="100%" height="100%" class="hidden-print"
+            alt="Escudo de la Universidad Nacional de Colombia" />
+        </svg>
+
+        <!--<![endif]-->
+        <!--[if lt IE 9]>
+            <img
+              src="images/escudoUnal.png"
+              width="93%"
+              height="auto"
+              class="hidden-print"
+            />
+          <![endif]-->
+        <img src="images/escudoUnal_black.png" class="d-none d-print-block"
+          alt="Escudo de la Universidad Nacional de Colombia" />
+      </a>
+    </div>
+    <!-- Seal -->
+    <div class="seal">
+      <img class="hidden-print" alt="Escudo de la República de Colombia" src="images/sealColombia.png" width="66"
+        height="66" />
+
+      <img class="d-none d-print-block" alt="Escudo de la República de Colombia" src="images/sealColombia_black.png"
+        width="66" height="66" />
+    </div>
+
+    <!-- Menú superior -->
+    <div class="firstMenu d-none d-xl-block">
+      <div class="content-fluid">
+        <nav class="navbar navbar-expand-xl nav navbar-dark">
+          <!-- perfiles -->
+          <div class="collapse navbar-collapse navbar-default" id="navbarSupportedContent">
+            <nav id="profiles">
+              <ul class="mr-auto nav justify-content-end">
+                <!-- <ul class="navbar-nav mr-auto nav justify-content-end"> -->
+                <li class="nav-item item_Aspirantes #>">
+                  <a href="http://aspirantes.unal.edu.co">Aspirantes</a>
+                </li>
+                <li class="nav-item item_Estudiantes #>">
+                  <a href="http://estudiantes.unal.edu.co">Estudiantes</a>
+                </li>
+                <li class="nav-item item_Egresados #>">
+                  <a href="http://egresados.unal.edu.co">Egresados</a>
+                </li>
+                <li class="nav-item item_Docentes #>">
+                  <a href="http://docentes.unal.edu.co">Docentes</a>
+                </li>
+                <li class="nav-item item_Administrativos #>">
+                  <a href="http://administrativos.unal.edu.co">Administrativos</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+          <!-- redes sociales -->
+          <ul class="socialLinks d-none d-xl-block">
+            <li>
+              <a href="https://www.facebook.com/UNALOficial" target="_blank" class="facebook"
+                title="Página oficial en Facebook"></a>
+            </li>
+            <li>
+              <a href="https://twitter.com/UNALOficial" target="_blank" class="twitter"
+                title="Cuenta oficial en Twitter"></a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/channel/UCnE6Zj2llVxcvL5I38B0Ceg" target="_blank" class="youtube"
+                title="Canal oficial de Youtube"></a>
+            </li>
+          </ul>
+          <!-- idioma -->
+          <div class="collapse btn-group languageMenu d-none d-xl-block">
+            <div class="btn btn-default dropdown-toggle" data-toggle="dropdown">
+              es<span class="caret"></span>
+            </div>
+            <ul class="dropdown-menu dropdown-menu-right">
+              <li><a href="index.html#">EN - English</a></li>
+              <li><a href="index.html#">GUC - Wayuunaiki</a></li>
+              <li><a href="index.html#">PBB - Nasa yuwe</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Menú inferior -->
+    <div id="bs-navbar" class="navigation d-none d-xl-block">
+      <!-- Título del sitio -->
+      <div class="site-url" id="subdominio">
+        <a href="http://pagovirtual.unal.edu.co/">pagovirtual.unal.edu.co</a>
+      </div>
+      <!-- Buscador -->
+      <div class="buscador" id="buscador">
+        <div class="gcse-searchbox-only" data-resultsurl="https://unal.edu.co/resultados-de-la-busqueda/"
+          data-newwindow="true"></div>
+      </div>
+      <!-- Main menu -->
+	  
+      <div class="navbar-dark mainMenu" id="main_menu_container">
+        <!-- Items menú principal - todos alineados a la izquierda -->
+        <div class="btn-group">
+          <div class="btn btn-default dropdown-toggle" data-toggle="dropdown">DIRECCIÓN<span class="caret"></span>
+          </div>
+          <ul class="dropdown-menu">
+            <li>
+              <a href="#" class="dropdown-item">Noticias</a>
+            </li>
+            <li>
+              <a href="#"  class="dropdown-item">Comunicados</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">Prestamos Sala Anexa 306</a>
+            </li>
+          </ul>
+        </div>
+        <div class="btn-group">
+          <div class="btn btn-default dropdown-toggle" data-toggle="dropdown">DIV. FINANCIERA<span class="caret"></span>
+          </div>
+          <ul class="dropdown-menu">
+            <li>
+              <a href="#" class="dropdown-item">Sección de Contabilidad</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">Sección de Contratación</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">Sección de Gestión de Bienes</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">Sección de Presupuesto</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">Sección de Tesoreria</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">Servicios</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">Directorio</a>
+            </li>
+          </ul>
+        </div>
+        <div class="btn-group">
+          <div class="btn btn-default dropdown-toggle" data-toggle="dropdown">DIV. LOGÍSTICA<span class="caret"></span>
+          </div>
+          <ul class="dropdown-menu">
+            <li>
+              <a href="#" class="dropdown-item">Logística</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">Sección de Transportes</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">PESV</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">Directorio</a>
+            </li>
+          </ul>
+        </div>
+        <div class="btn-group">
+          <div class="btn btn-default dropdown-toggle" data-toggle="dropdown">DIV. VIGILANCIA Y SEGURIDAD<span class="caret"></span>
+          </div>
+          <ul class="dropdown-menu">
+            <li>
+              <a href="#" class="dropdown-item">Servicios</a>
+            </li>
+            <li>
+              <a href="#" class="dropdown-item">Directorio</a>
+            </li>
+          </ul>
+        </div>
+        <div class="btn-group">
+          <a href="#" class="btn btn-default">SERVICIOS</a>
+        </div>
+        <div class="btn-group">
+          <a href="#" class="btn btn-default">DIRECTORIO</a>
+        </div>
+      </div>
+      <!-- Servicios label -->
+      <div class="btn-group d-none">
+        <div class="btn btn-default dropdown-toggle" data-toggle="dropdown" id="navbarSupportedContent"
+          data-target="#services">
+          Servicios<span class="caret"></span>
+        </div>
+      </div>
+      <!-- Perfiles -->
+      <div class="btn-group d-none">
+        <div class="btn btn-default dropdown-toggle" data-toggle="dropdown" id="navbarSupportedContent"
+          data-target="#profiles">
+          Perfiles<span class="caret"></span>
+        </div>
+      </div>
+    </div>
+
+    <!--Navbar-->
+    <nav class="navbar navbar-light light-blue lighten-4 main_menu">
+      <!-- Navbar brand -->
+      <a class="navbar-brand d-block d-xl-none" href="#"></a>
+
+      <!-- Collapse button -->
+      <button class="navbar-toggler collapsed d-block d-xl-none" type="button" data-toggle="collapse"
+        data-target="#navbar_content" aria-controls="navbar_content" aria-expanded="false"
+        aria-label="Toggle navigation" id="btn_hamburguer">
+        <!-- <span class="navbar-toggler-icon"></span> -->
+      </button>
+
+      <!-- Collapsible content -->
+      <div class="collapse navbar-collapse" id="navbar_content">
+        <!-- subdominio -->
+        <div class="site-url" id="container_subdominio_mobil"></div>
+        <!-- buscador -->
+        <div class="buscador" id="container_buscador_mobil"></div>
+        <!-- main -->
+        <div id="container_mainmenu_mobil"></div>
+  <!-- Sedes mobile button removed -->
+
+        <!-- Servicios -->
+        <div class="btn-group d-block d-xl-none hidden-print">
+          <div class="btn btn-default dropdown-toggle" data-toggle="collapse" data-target="#container_servicios_mobil"
+            aria-controls="container_servicios_mobil">
+            Servicios<span class="caret"> </span>
+          </div>
+        </div>
+        <div class="collapse" id="container_servicios_mobil"></div>
+
+        <!-- Perfiles -->
+        <div class="btn-group d-block d-xl-none hidden-print">
+          <div class="btn btn-default dropdown-toggle" data-toggle="collapse" data-target="#container_profiles_mobil"
+            aria-controls="container_profiles_mobil">
+            Perfiles<span class="caret"> </span>
+          </div>
+        </div>
+        <div class="collapse" id="container_profiles_mobil"></div>
+      </div>
+      <!-- Collapsible content -->
+    </nav>
+  </header>
+
+  <!-- defaultpanel -->
+  <!-- Panel de accesibilidad -->
+  <div class="tx-unal-accesibilidad">
+    <!-- defaultpanel -->
+    <div id="panel-accesibilidad" style="display: none" class="panel-content container-fluid">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="row">
+            <div class="col-md-3">
+              <h4>Tamaño letra</h4>
+              <button class="boton-panel" id="letra-disminuir" onclick="cambiarTamanioLetra('-')" type="submit" name=""
+                value="">
+                A<sup>-</sup>
+              </button>
+              <button class="boton-panel" id="letra-aumentar" onclick="cambiarTamanioLetra('+')" type="submit" name=""
+                value="">
+                A<sup>+</sup>
+              </button>
+              <input disabled="1" class="letras-porcentaje" id="letter-percent" type="text" name="" value="100%" />
+            </div>
+            <div class="col-md-3">
+              <h4>Cambiar Contrastes</h4>
+              <button class="boton-panel" id="contraste-1" onclick="cambiarContrastes(1)" type="submit" name=""
+                value="">
+                1
+              </button>
+              <button class="boton-panel" id="contraste-2" onclick="cambiarContrastes(2)" type="submit" name=""
+                value="">
+                2
+              </button>
+              <button class="boton-panel" id="contrate-3" onclick="cambiarContrastes(3)" type="submit" name="" value="">
+                3
+              </button>
+            </div>
+            <div class="col-md-3">
+              <h4>Invertir colores</h4>
+              <button class="boton-panel" id="inversor" onclick="invertirColores()" type="submit" name="" value="">
+                Aplicar
+              </button>
+            </div>
+            <div class="col-md-3">
+              <h4>Restablecer ajustes</h4>
+              <button class="boton-panel" id="defaul-config" onclick="defaultConfig()" type="submit" name="" value="">
+                Aplicar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- /content wrapper for padding -->
+  </div>
+  <!-- /content wrapper for padding -->
+
+  <!-- __________________ PANTALLA PRINCIPAL  _____________________________________ -->
+  <!-- Contenido -->
+  <main class="pago-virtual-main">
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-class">Dirección Financiera y Administrativa - Sede Bogotá</div>
+    
+    <!-- Sección Principal Pago Virtual -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <div class="logo-section">
+              <!-- Logo de Pago Virtual -->
+              <img src="images/logoPago Virtual.png" alt="Logo Pago Virtual" class="pago-virtual-logo" />
+              <h1 class="main-title">Pago Virtual.</h1>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="description-section">
+              <p class="main-description">
+                Es una herramienta tecnológica que facilita la gestión de los<br>recaudos en la Universidad Nacional de Colombia, Sede Bogotá.<br>A través de la plataforma Ecollect, este sistema permite la<br>identificación de ingresos en tiempo real, la realización de<br>transacciones de manera ágil y la generación de informes<br>detallados.
+              </p>
+              <p class="secondary-description">
+                Integra tres canales de pago: PSE, tarjeta de crédito y cupón de pago,<br>brindando a los usuarios una experiencia eficiente y segura. Su<br>principal función es la administración operativa de los servicios de<br>recaudo, permitiendo la creación y parametrización de servicios y<br>asegurando el flujo adecuado de las transacciones dentro de la<br>infraestructura institucional.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Navegación de Secciones - DENTRO del hero para posición absoluta correcta -->
+      <section class="navigation-section">
+        <div class="container">
+          <div class="navigation-pills">
+            <a href="#" class="nav-pill active two-lines">División<br>Financiera</a>
+            <a href="#" class="nav-pill two-lines">Sección de<br>Contabilidad</a>
+            <a href="#" class="nav-pill two-lines">Sección de<br>Contratación</a>
+            <a href="#" class="nav-pill two-lines">Sección de Gestión<br>de Bienes</a>
+            <a href="#" class="nav-pill two-lines">Sección de<br>Presupuesto</a>
+            <a href="#" class="nav-pill two-lines">Sección de<br>Tesorería</a>
+            <a href="#" class="nav-pill">Servicios</a>
+            <a href="#" class="nav-pill">Directorio</a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Sección de Funciones -->
+    <section class="functions-section">
+      <div class="container">
+        <h2 class="section-title">Funciones.</h2>
+        <p class="section-subtitle">Ofrece una variedad de funciones para facilitar la gestión de servicios y<br>pagos. A continuación, se presentan las funciones:</p>
+        
+        <div class="row functions-grid">
+          <div class="col-md-4">
+            <div class="function-card">
+              <div class="function-icon">
+                <img src="images/logoGestionServicios.png" alt="Icono Gestión de Servicios" class="icon-img" width="120" height="120" loading="lazy" />
+              </div>
+              <h3 class="function-title">Gestión de Servicios.</h3>
+              <p class="function-description">
+                Parametrización de servicios (de<br>apoyo a la gestión a excepción de<br>matriculas). Creación,<br>modificación, eliminación.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="function-card">
+              <div class="function-icon">
+                <img src="images/logoSoporteAsistencia.png" alt="Icono Soporte y Asistencia" class="icon-img" width="120" height="120" loading="lazy" />
+              </div>
+              <h3 class="function-title">Soporte y Asistencia en Transacciones.</h3>
+              <p class="function-description">
+                Soporte transaccional, atención de<br>requerimientos en temas<br>transaccionales (validaciones de<br>pago, funcionamiento de los<br>canales de pago, dudas<br>relacionadas con la oferta, entre<br>otros).
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="function-card">
+              <div class="function-icon">
+                <img src="images/logoCompromisoAtencion.png" alt="Icono Compromiso de Atención" class="icon-img" width="120" height="120" loading="lazy" />
+              </div>
+              <h3 class="function-title">Compromiso de Atención.</h3>
+              <p class="function-description">
+                Promesa de servicios: 7 días<br>hábiles para creación de servicios<br>nuevos y 5 días para modificación<br>de servicios ya existentes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Servicios Rediseñada -->
+    <section class="services-section" aria-labelledby="services-heading">
+      <div class="container services-layout">
+        <header class="services-header">
+          <h2 id="services-heading" class="services-title-left">Servicios.</h2>
+        </header>
+        <div class="services-intro">
+          <p class="services-description">La plataforma de pagos virtuales de la Universidad Nacional ofrece<br>
+            diversos servicios para facilitar la gestión de pagos y transacciones.<br>
+            Estos servicios permiten a las dependencias y usuarios gestionar sus<br>
+            necesidades financieras de manera rápida y segura.</p>
+        </div>
+        <div class="services-full" role="region" aria-describedby="services-heading">
+          <ul class="services-list" role="list">
+            <li class="service-item">
+              <span class="service-text">Solicitud de creación o modificación de un servicio dentro del módulo de recaudo en la plataforma de Ecollect.</span>
+              <span class="service-btn icon-static" aria-hidden="true">
+                <img src="images/masServicios.png" alt="" class="btn-icon" width="34" height="34" loading="lazy" />
+              </span>
+            </li>
+            <li class="service-item">
+              <span class="service-text">Pago de un servicio a través de la página de pago virtual.</span>
+              <span class="service-btn icon-static" aria-hidden="true">
+                <img src="images/masServicios.png" alt="" class="btn-icon" width="34" height="34" loading="lazy" />
+              </span>
+            </li>
+            <li class="service-item">
+              <span class="service-text">Solicitar la copia de un comprobante de pago.</span>
+              <span class="service-btn icon-static" aria-hidden="true">
+                <img src="images/masServicios.png" alt="" class="btn-icon" width="34" height="34" loading="lazy" />
+              </span>
+            </li>
+            <li class="service-item">
+              <span class="service-text">Solicitar la creación de un usuario de consulta en la plataforma de Ecollect.</span>
+              <span class="service-btn icon-static" aria-hidden="true">
+                <img src="images/masServicios.png" alt="" class="btn-icon" width="34" height="34" loading="lazy" />
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Preguntas Frecuentes -->
+    <section class="faq-section" aria-labelledby="faq-heading">
+      <div class="container faq-layout">
+        <header class="faq-header">
+          <h2 id="faq-heading" class="faq-title-left">Preguntas<br>frecuentes.</h2>
+        </header>
+        <div class="faq-content" role="region" aria-describedby="faq-heading">
+          <ul class="faq-list" role="list">
+            <li class="faq-item">
+              <span class="faq-question">¿Con cuánto tiempo de anticipación se deben enviar las<br>solicitudes de creación o modificación de un servicio?</span>
+              <span class="faq-btn icon-static" aria-hidden="true">
+                <img src="images/masFAQ.png" alt="" class="faq-icon" width="36" height="36" loading="lazy" />
+              </span>
+            </li>
+            <li class="faq-item">
+              <span class="faq-question">¿Cuáles son las funciones de un usuario de consulta?</span>
+              <span class="faq-btn icon-static" aria-hidden="true">
+                <img src="images/masFAQ.png" alt="" class="faq-icon" width="36" height="36" loading="lazy" />
+              </span>
+            </li>
+            <li class="faq-item">
+              <span class="faq-question">¿Qué debo hacer si no puedo realizar un pago a través<br>de la plataforma de pago virtual?</span>
+              <span class="faq-btn icon-static" aria-hidden="true">
+                <img src="images/masFAQ.png" alt="" class="faq-icon" width="36" height="36" loading="lazy" />
+              </span>
+            </li>
+            <li class="faq-item">
+              <span class="faq-question">¿Dónde puedo realizar las consultas relacionadas con<br>pago de matrículas de pregrado y posgrado?</span>
+              <span class="faq-btn icon-static" aria-hidden="true">
+                <img src="images/masFAQ.png" alt="" class="faq-icon" width="36" height="36" loading="lazy" />
+              </span>
+            </li>
+            <li class="faq-item">
+              <span class="faq-question">¿Qué debo hacer al realizar el tramite de pago?</span>
+              <span class="faq-btn icon-static" aria-hidden="true">
+                <img src="images/masFAQ.png" alt="" class="faq-icon" width="36" height="36" loading="lazy" />
+              </span>
+            </li>
+            <li class="faq-item">
+              <span class="faq-question">¿Dónde puedo obtener información sobre la devolución<br>de mi dinero?</span>
+              <span class="faq-btn icon-static" aria-hidden="true">
+                <img src="images/masFAQ.png" alt="" class="faq-icon" width="36" height="36" loading="lazy" />
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Contacto Rediseñada -->
+    <section class="contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-layout">
+        <h2 id="contact-heading" class="visually-hidden">Información de contacto</h2>
+        <!-- Panel Administrador Pago Virtual -->
+        <article class="admin-panel" aria-labelledby="admin-panel-title">
+          <div class="admin-panel__color" aria-hidden="true"></div>
+          <div class="admin-panel__body">
+            <h3 id="admin-panel-title" class="admin-panel__title">Administrador Pago virtual.</h3>
+            <ul class="admin-panel__list" role="list">
+              <li class="admin-panel__item">
+                  <span class="icon-wrapper" aria-hidden="true"> 
+                    <img src="images/ubication.png" alt="ubicación" width="28" height="28" loading="lazy" />
+                  </span>
+                <div class="item-text">
+                  <p class="item-label">Atención presencial.</p>
+                  <p class="item-detail">Universidad Nacional de Colombia<br>Edificio Uriel Gutiérrez<br>Oficina 360 (Tercer piso ala norte)</p>
+                </div>
+              </li>
+              <li class="admin-panel__item">
+                <span class="icon-wrapper" aria-hidden="true">
+                  <img src="images/phone.png" alt="teléfono" width="28" height="28" loading="lazy" />
+                </span>
+                <div class="item-text">
+                  <p class="item-label">Atención Telefónica:</p>
+                  <p class="item-detail">PBX +57 (601) 316 5000<br>Ext. 18124 - 18126.</p>
+                </div>
+              </li>
+              <li class="admin-panel__item">
+                <span class="icon-wrapper" aria-hidden="true">
+                  <img src="images/email.png" alt="correo" width="28" height="28" loading="lazy" />
+                </span>
+                <div class="item-text">
+                  <p class="item-label">Correo Electrónico:</p>
+                  <p class="item-detail"><a href="mailto:pagovirtual_bog@unal.edu.co" class="mail-link">pagovirtual_bog@unal.edu.co</a></p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </article>
+        <!-- Panel lateral: chats y directorio -->
+        <div class="support-stack">
+          <article class="chat-card" aria-labelledby="chat-card-title">
+            <h3 id="chat-card-title" class="chat-card__title">Chats de atención virtual</h3>
+            <ul class="chat-list" role="list">
+              <li class="chat-item">
+                <span class="icon-wrapper" aria-hidden="true">
+                  <img src="images/chat.png" alt="chat" width="26" height="26" loading="lazy" />
+                </span>
+                <p class="chat-text"><span class="chat-label">Chat virtual de Hangouts.</span></p>
+              </li>
+              <li class="chat-item">
+                <span class="icon-wrapper" aria-hidden="true">
+                  <img src="images/chat.png" alt="chat" width="26" height="26" loading="lazy" />
+                </span>
+                <p class="chat-text"><span class="chat-label">Chatbot de la División Financiera Sede Bogotá.</span></p>
+              </li>
+            </ul>
+          </article>
+          <a href="#" class="directory-card" aria-label="Ir al directorio">
+            <span class="directory-text">Directorio.</span>
+            <span class="dir-icon" aria-hidden="true">
+              <img src="images/arrow.png" alt="ir al directorio" width="30" height="30" loading="lazy" />
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+
+  <!-- _______________________________________FOOTER PLANTILLA_____________________________________________ -->
+  <!-- Footer -->
+  <footer class="clear container-fluid">
+    <div class="row">
+      <nav class="col-lg-3 col-md-3 col-sm-4 col-6 gobiernoLinea">
+        <a href="http://www.legal.unal.edu.co" target="_top">Régimen Legal</a>
+        <a href="http://personal.unal.edu.co" target="_top">Talento humano</a>
+        <a href="https://portaladquisiciones.unal.edu.co/" target="_top">Contratación</a>
+        <a href="http://personal.unal.edu.co" target="_top">Ofertas de empleo</a>
+        <a href="http://launalcuenta.unal.edu.co/" target="_top">Rendición de cuentas</a>
+        <a href="http://docentes.unal.edu.co/concurso-profesoral/" target="_top">Concurso docente</a>
+        <a href="http://www.pagovirtual.unal.edu.co/" target="_top">Pago Virtual</a>
+        <a href="http://controlinterno.unal.edu.co/" target="_top">Control interno</a>
+        <a href="http://siga.unal.edu.co" target="_top">Calidad</a>
+        <a href="http://unal.edu.co/buzon-de-notificaciones/" target="_self">Buzón de notificaciones</a>
+      </nav>
+      <nav class="col-lg-3 col-md-3 col-sm-4 col-6 gobiernoLinea">
+        <a href="https://smartkey.xertica.com/cloudkey/a/unal.edu.co/user/login" target="_top">Correo institucional</a>
+        <a href="index.html#">Mapa del sitio</a>
+        <a href="http://redessociales.unal.edu.co" target="_top">Redes Sociales</a>
+        <a href="index.html#">FAQ</a>
+        <a href="http://quejasyreclamos.unal.edu.co/" target="_self">Quejas y reclamos</a>
+        <a href="http://unal.edu.co/atencion-en-linea/" target="_self">Atención en línea</a>
+        <a href="http://unal.edu.co/encuesta/" target="_self">Encuesta</a>
+        <a href="index.html#">Contáctenos</a>
+        <a href="http://estadisticas.unal.edu.co/" target="_top">Estadísticas</a>
+        <a href="index.html#">Glosario</a>
+      </nav>
+      <div class="col-lg-4 col-md-4 col-sm-4 col-12 footer-info">
+        <div class="row footer-info-spacing">
+          <p class="col-lg-6 col-md-12 col-sm-12 col-6 contacto">
+            <b>Contacto página web:</b><br />
+            Carrera 45 # 26-85 Of. 000<br />
+            Edif. Uriel Gutiérrez<br />
+            Bogotá D.C., Colombia<br />
+            (+57 1) 316 5000 Ext. 00000
+          </p>
+          <p class="col-lg-6 col-md-12 col-sm-12 col-6 derechos">
+            <a href="https://unal.edu.co/fileadmin/user_upload/docs/legal.pdf" target="_blank">&copy; Copyright
+              2019</a><br />
+            Algunos derechos reservados.<br />
+            <a title="Comuníquese con el administrador de este sitio web"
+              href="mailto:correo@unal.edu.co">correo@unal.edu.co</a><br />
+            <a href="acercade.html">Acerca de este sitio web</a><br />
+            Actualización: 20/08/25
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-2 col-sm-12 col-12 logos">
+        <div class="row px-3">
+          <div class="col-lg-6 col-md-12 col-sm-6 col-6 no-padding">
+            <div class="row mx-1">
+              <a class="col-md-12 col-sm-6 col-6" href="http://orgullo.unal.edu.co">
+                <img class="hidden-print" alt="Orgullo UN" src="images/log_orgullo.png" width="78" height="21" />
+                <img class="d-none d-print-block" alt="Orgullo UN" src="images/log_orgullo_black.png" width="94"
+                  height="37" />
+              </a>
+              <a class="col-md-12 col-sm-6 col-6 imgAgencia" href="https://agenciadenoticias.unal.edu.co">
+                <img class="hidden-print" alt="Agencia de Noticias" src="images/log_agenc.png" width="94" height="25" />
+                <img class="d-none d-print-block" alt="Agencia de Noticias" src="images/log_agenc_black.png" width="94"
+                  height="37" />
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-12 col-sm-6 col-6 no-padding">
+            <div class="row mx-1">
+              <a class="col-md-12 col-sm-6 col-6" href="https://www.gov.co/">
+                <img alt="Portal Único del Estado Colombiano" src="images/log_gobiern.png" width="67" height="51" />
+              </a>
+              <a class="col-md-12 col-sm-6 col-6" href="http://www.contaduria.gov.co/">
+                <img alt="Contaduría General de la República" src="images/log_contra.png" width="67" height="51" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- librerías javascript especial_______________________________________________________________________________________ -->
+
+  <!-- <script src="https://cdns.cloudflare.com/ajax/libs/gsap/3.7.0/gsap.min.js"></script> -->
+  <script src="./js/gsap-public/minified/gsap.min.js"></script>
+  <!-- <script src="https://cdns.cloudflare.com/ajax/libs/gsap/3.7.0/ScrollTrigger.min.js"></script> -->
+  <script src="./js/gsap-public/minified/ScrollToPlugin.min.js"></script>
+  <script src="./js/gsap-public/minified/ScrollTrigger.min.js"></script>
+  <script src="./js/gsap-public/minified/Draggable.min.js"></script>
+  <!-- <script src="./assets/js/app.js"></script> -->
+
+  <script src="js/simpleParallax.min.js"></script>
+  <!-- swiper carousel---------------------------------------- -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+  <script src="./Resources/Public/js/scripts.js"></script>
+  <script src="https://vjs.zencdn.net/8.3.0/video.min.js"></script>
+  <!-- flex-slider -->
+  <script src="/typo3conf/ext/newsslider/Resources/Public/Scripts/jquery.flexslider-min.js?1602067235"></script>
+  <!-- Pago Virtual JavaScript -->
+  <script src="js/base.js"></script>
+  <!-- librerías especial_______________________________________________________________________________________ -->
+</body>
+
+</html>

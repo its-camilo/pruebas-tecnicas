@@ -1,0 +1,202 @@
+/* Estilos para centrar los íconos plus */
+.service-btn.icon-static,
+.faq-btn.icon-static {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-width: 48px !important;
+    min-height: 48px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Asegurar que los íconos estén centrados dentro de sus contenedores */
+.service-btn .btn-icon,
+.faq-btn .faq-icon {
+    display: block !important;
+    margin: 0 auto !important;
+    position: relative !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+}
+
+/* Mantener el mismo centrado en pantallas pequeñas */
+@media (max-width: 768px) {
+    .service-btn.icon-static,
+    .faq-btn.icon-static {
+        min-width: 48px !important;
+        min-height: 48px !important;
+    }
+}
+
+/* Estilos específicos para los chats */
+.chat-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.chat-item {
+    display: flex !important;
+    align-items: flex-start !important; /* Alineación superior para iconos */
+    gap: 12px !important;
+    margin-bottom: 16px !important;
+    padding: 0 !important;
+}
+
+.chat-item .icon-wrapper {
+    flex-shrink: 0 !important;
+    width: 26px !important;
+    height: 26px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transform: none !important;
+    margin: 0 !important;
+    position: relative !important;
+    top: 3px !important; /* Ajuste fino para alinear con la primera línea de texto */
+}
+
+.chat-item .icon-wrapper img {
+    width: 24px !important;
+    height: 24px !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+.chat-text {
+    margin: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+    line-height: 1.4 !important;
+}
+
+.chat-label {
+    margin: 0 !important;
+    padding: 0 !important;
+    line-height: 1.2 !important;
+    display: block !important;
+}
+
+/* Ajustes específicos para pantallas pequeñas */
+@media (max-width: 768px) {
+    .chat-card {
+        padding: 20px !important;
+    }
+
+    .chat-item {
+        margin-bottom: 12px !important;
+    }
+
+    .chat-item:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    .chat-text {
+        font-size: 14px !important;
+    }
+}
+
+/* Ajustes para pantallas muy pequeñas */
+@media (max-width: 480px) {
+    .chat-item .icon-wrapper {
+        width: 24px !important;
+        height: 24px !important;
+        top: 2px !important; /* Ajuste más fino para pantallas pequeñas */
+    }
+
+    .chat-item .icon-wrapper img {
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+    .chat-item {
+        gap: 10px !important;
+    }
+}
+
+/* Estilos para la información de contacto */
+.admin-panel__item {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 16px !important;
+    margin-bottom: 20px !important;
+}
+
+.admin-panel__item:last-child {
+    margin-bottom: 0 !important;
+}
+
+.item-text {
+    flex: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+    text-align: left !important;
+}
+
+.item-label {
+    font-family: 'Ancizar Sans', Arial, sans-serif !important;
+    font-size: 0.95rem !important;
+    font-weight: 700 !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.02em !important;
+    color: var(--primary-color) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+}
+
+.item-detail {
+    font-family: 'Ancizar Sans', Arial, sans-serif !important;
+    font-size: 0.95rem !important;
+    line-height: 1.4 !important;
+    color: var(--primary-color) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.item-detail br {
+    display: block !important;
+    content: "" !important;
+    margin-bottom: 2px !important;
+}
+
+/* Ajustes específicos para el correo electrónico */
+.mail-link {
+    color: var(--primary-color) !important;
+    text-decoration: none !important;
+    font-weight: 500 !important;
+    display: inline-block !important;
+}
+
+.mail-link:hover {
+    text-decoration: underline !important;
+}
+
+/* Ajustes responsivos para la información de contacto */
+@media (max-width: 768px) {
+    .admin-panel__item {
+        gap: 12px !important;
+    }
+
+    .item-text {
+        gap: 2px !important;
+    }
+
+    .item-label,
+    .item-detail {
+        font-size: 0.9rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-panel__item {
+        gap: 10px !important;
+    }
+
+    .item-label,
+    .item-detail {
+        font-size: 0.85rem !important;
+    }
+}

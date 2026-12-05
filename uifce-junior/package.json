@@ -1,0 +1,13 @@
+{
+  "name": "gestor-solicitudes-uifce",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gestor de Solicitudes UIFCE — Parte B prueba técnica Junior Desarrollo",
+  "scripts": {
+    "test": "node --test tests/**/*.test.js"
+  },
+  "devDependencies": {
+    "fast-check": "^4.1.1"
+  }
+}
